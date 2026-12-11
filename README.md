@@ -148,15 +148,15 @@
 ```text
 КЛИЕНТЫ
    |
-   | Clients.Id = Orders.ClientId
+Clients.Id = Orders.ClientId
    |
 ЗАКАЗЫ
    |
-   | Orders.Id = OrderItems.OrderId
+Orders.Id = OrderItems.OrderId
    |
 СОСТАВ ЗАКАЗОВ
    |
-   | OrderItems.MenuItemId = Menu.Id
+OrderItems.MenuItemId = Menu.Id
    |
 МЕНЮ
 ```
@@ -224,7 +224,7 @@
 Пустые строки данных пропускаются, если отсутствует идентификатор записи.
 
 **Путь к скриншоту загрузки базы данных:**  
-`Readme.Assets/01_Database_Load.png`
+Readme.Assets/01_Database_Load.png
 
 ## 8. Отображение таблиц
 
@@ -251,7 +251,7 @@
 **Почему выбран общий метод:** вместо создания четырёх почти одинаковых циклов реализована одна универсальная функция. Это уменьшает повторение кода и упрощает его поддержку.
 
 **Путь к скриншоту просмотра таблицы:**  
-`Readme.Assets/02_View_Menu.png`
+Readme.Assets/02_View_Menu.png
 
 ## 9. Добавление записей
 
